@@ -24,3 +24,18 @@ Stuck or have a question?
 ---
 
 Have fun building and experimenting 🚀
+
+# DeckFlowWeb
+
+Browser-based DJ mixer with tempo control, loops, and cue points. Built with React, TypeScript, and Elementary Audio (WASM).
+
+## Live demo
+
+https://dacameragirl.github.io/DeckFlowWeb/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
